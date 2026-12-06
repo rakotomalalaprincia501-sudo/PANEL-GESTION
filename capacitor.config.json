@@ -1,0 +1,7 @@
+
+{
+  "appId": "com.judica.panelgestion",
+  "appName": "Panel Gestion",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
