@@ -1,0 +1,108 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+}
+
+.header {
+    background: #172a46;
+    padding: 20px;
+    text-align: center;
+}
+
+.header h2 {
+    color: #28d7a0;
+    margin: 0;
+}
+
+.header p {
+    color: #b8c7d9;
+    margin-bottom: 0;
+}
+
+.sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 15px;
+    background: #142238;
+}
+
+button {
+    background: #16a981;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 9px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:active {
+    background: #087d61;
+}
+
+.container {
+    padding: 15px;
+}
+
+.page {
+    display: none;
+    background: #20344e;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.page.active {
+    display: block;
+}
+
+.page h2 {
+    color: #28d7a0;
+    margin-top: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.card {
+    background: #172a46;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid #31506e;
+}
+
+.card h3 {
+    color: #28d7a0;
+}
+
+.card p {
+    color: #e0e8f0;
+}
+
+input, select {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: none;
+    background: white;
+    color: #172a46;
+    font-size: 15px;
+}
+
+#userList, #adminList, #subscriptionList {
+    margin-top: 15px;
+}
