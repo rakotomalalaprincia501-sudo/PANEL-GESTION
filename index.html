@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Gestion Abonnement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h2>GESTION PANEL</h2>
+        <p>DVB-T + DVB-S2</p>
+    </header>
+
+    <nav class="sidebar">
+        <button onclick="showPage('dashboard')">Tableau de bord</button>
+        <button onclick="showPage('users')">Utilisateurs</button>
+        <button onclick="showPage('abonnements')">Abonnements</button>
+        <button onclick="showPage('admins')">Administrateurs</button>
+        <button onclick="showPage('settings')">Paramètres</button>
+    </nav>
+
+    <main class="container">
+
+        <!-- DASHBOARD -->
+        <section id="dashboard" class="page active">
+            <h2>Tableau de bord</h2>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>Total utilisateurs</h3>
+                    <p id="totalUsers">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Abonnements actifs</h3>
+                    <p id="activeSubs">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Expirés</h3>
+                    <p id="expiredSubs">0</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- UTILISATEURS -->
+        <section id="users" class="page">
+            <h2>Gestion utilisateurs</h2>
+
+            <input type="text" id="userName"
+                placeholder="Nom utilisateur">
+
+            <input type="text" id="userPhone"
+                placeholder="Téléphone">
+
+            <input type="text" id="userDecoder"
+                placeholder="Numéro décodeur">
+
+            <select id="userType">
+                <option value="DVB-T">DVB-T</option>
+                <option value="DVB-S2">DVB-S2</option>
+            </select>
+
+            <button onclick="addUser()">Ajouter utilisateur</button>
+
+            <input type="text" id="searchUser"
+                placeholder="Rechercher utilisateur..."
+                oninput="displayUsers()">
+
+            <div id="userList"></div>
+        </section>
+
+        <!-- ABONNEMENTS -->
+        <section id="abonnements" class="page">
+            <h2>Gestion abonnements</h2>
+
+            <div id="subscriptionList"></div>
+        </section>
+
+        <!-- ADMINISTRATEURS -->
+        <section id="admins" class="page">
+            <h2>Administrateurs</h2>
+
+            <input type="text" id="adminName"
+                placeholder="Nom administrateur">
+
+            <input type="password" id="adminPassword"
+                placeholder="Mot de passe">
+
+            <button onclick="addAdmin()">Ajouter administrateur</button>
+
+            <div id="adminList"></div>
+        </section>
+
+        <!-- PARAMETRES -->
+        <section id="settings" class="page">
+            <h2>Paramètres</h2>
+
+            <p>Gestion du Panel DVB-T + DVB-S2</p>
+
+            <button onclick="exportData()">Exporter les données</button>
+
+            <button onclick="resetData()">Réinitialiser les données</button>
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
