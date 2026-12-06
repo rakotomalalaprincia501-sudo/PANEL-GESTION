@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Panel Gestion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h2>PANEL GESTION</h2>
+    <p>Administration des abonnements</p>
+  </header>
+
+  <main>
+
+    <section class="dashboard">
+      <h3>Tableau de bord</h3>
+
+      <div class="stats">
+
+        <div class="card">
+          <span>Utilisateurs</span>
+          <h2 id="total">0</h2>
+        </div>
+
+        <div class="card">
+          <span>Abonnements actifs</span>
+          <h2 id="actifs">0</h2>
+        </div>
+
+        <div class="card">
+          <span>Abonnements expirés</span>
+          <h2 id="expires">0</h2>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="menu">
+      <button onclick="showPage('users')">
+        Gestion utilisateurs
+      </button>
+
+      <button onclick="showPage('subscriptions')">
+        Gestion abonnements
+      </button>
+
+      <button onclick="showPage('admins')">
+        Administrateurs
+      </button>
+    </section>
+
+    <section id="users" class="page">
+
+      <h3>Ajouter utilisateur</h3>
+
+      <input
+        id="username"
+        type="text"
+        placeholder="Nom utilisateur"
+      >
+
+      <input
+        id="phone"
+        type="tel"
+        placeholder="Téléphone"
+      >
+
+      <button onclick="addUser()">
+        Ajouter utilisateur
+      </button>
+
+      <h3>Liste des utilisateurs</h3>
+
+      <div id="userList"></div>
+
+    </section>
+
+    <section id="subscriptions" class="page">
+
+      <h3>Gestion abonnements</h3>
+
+      <p>Gestion des abonnements utilisateurs.</p>
+
+    </section>
+
+    <section id="admins" class="page">
+
+      <h3>Administrateurs</h3>
+
+      <p>Gestion des comptes administrateurs.</p>
+
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
